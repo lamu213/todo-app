@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Do or Die &mdash; Todo App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>do or die<span class="dot">.</span></h1>
+      <p class="subtitle">deadlines don't wait.</p>
+    </header>
+
+    <form id="todo-form" class="todo-form">
+      <div class="input-row">
+        <input type="text" id="title-input" placeholder="What needs to get done?" required />
+        <input type="date" id="deadline-input" required />
+      </div>
+      <div class="input-row">
+        <input type="text" id="location-input" placeholder="Location (e.g. Home, Office)" />
+        <select id="priority-input">
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+          <option value="critical">Critical</option>
+        </select>
+        <button type="submit">Add Task</button>
+      </div>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="pending">Pending</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <div id="todo-list" class="todo-list"></div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
