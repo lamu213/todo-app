@@ -1,0 +1,7 @@
+[build]
+  excluded = false
+  includes = ["*"]
+
+[[buildpacks]]
+  id = "heroku/static"
+  version = "0.1.0"
